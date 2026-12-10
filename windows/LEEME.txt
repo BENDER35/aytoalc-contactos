@@ -1,0 +1,33 @@
+# aytoalc Contactos — Windows
+
+## Requisitos
+Ninguno. `aytoalcContactos.exe` es autocontenido (.NET 10, win-x64):
+no hace falta instalar .NET ni Java.
+
+## Uso rápido
+Abre una consola (PowerShell o CMD) en esta carpeta y ejecuta:
+
+```bat
+aytoalcContactos.exe --help
+aytoalcContactos.exe search sac
+aytoalcContactos.exe search cultura --district Norte
+aytoalcContactos.exe people --party PSOE
+aytoalcContactos.exe show policia-central
+aytoalcContactos.exe list --category Seguridad --json
+```
+
+También puedes hacer doble clic en `aytoalc.bat` (se abre una consola y
+se muestra la ayuda). Para conservar la ventana abierta al terminar, ejecuta
+desde una consola, no con doble clic.
+
+## Nota sobre acentos en la consola
+La aplicación configura la salida en UTF-8. Si usas una consola antigua y ves
+caracteres raros, ejecuta `chcp 65001` antes de lanzar el programa.
+
+## Datos
+Los datos oficiales van incrustados en el ejecutable. Para actualizarlos sin
+recompilar, descarga los CSV actualizados y usa:
+
+```bat
+aytoalcContactos.exe list --data-dir C:\ruta\a\data
+```
